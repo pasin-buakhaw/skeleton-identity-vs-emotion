@@ -6,7 +6,7 @@ This is a small preliminary study on the [Kinematic Dataset of Actors Expressing
 We train traditional ML (LR, RF) and ST-GCN models, compare random and leave-performer-out splits, and apply eight skeleton normalizations to see how much identity they remove.
 Gender is used as a stand in for two groups, as practice before working with DIEM-A.
  
-**Report:** [preliminary_experiment.pdf](https://drive.google.com/file/d/1rwdZF6Rokd-EZRPKPlcH0ClKyyWHRpZM/view?usp=sharing)
+**Report:** [preliminary_experiment.pdf](https://drive.google.com/file/d/12aFp30sObOFBz5A-taxOPxfWeiTQCHt5/view?usp=sharing)
  
 ## Main findings
  
