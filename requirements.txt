@@ -1,0 +1,8 @@
+bvh==0.3
+numpy>=2.5
+pandas>=2.2
+scikit-learn>=1.9
+scipy>=1.18
+torch>=2.13
+tqdm>=4.67
+matplotlib>=3.10
